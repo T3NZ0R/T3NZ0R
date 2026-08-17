@@ -64,7 +64,7 @@ Money moving. Orders executing. Accounts balancing. I work mostly in **fintech a
 </div>
 ## 💼 Experience
  
-**Middle+ Frontend Developer — INOX** · Nov 2025 – present
+**Senior Frontend Developer — INOX** · Nov 2025 – present
 B2B SaaS for UK property management. Led the full JS → TypeScript migration, replaced Ant Design with shadcn/ui, built AI-powered invoice processing, and created the e2e test suite from scratch. Also built the marketing site on Next.js with full technical SEO.
  
 **Middle Frontend Developer — SWIPEX** · Nov 2024 – Nov 2025
