@@ -87,15 +87,6 @@ Ukrainian — native · English — B2
  
 ---
  
-## 📊 GitHub Stats
- 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=T3NZ0R&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T3NZ0R&layout=compact&hide_border=true&theme=default" alt="Top Languages" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=T3NZ0R&hide_border=true&theme=default" alt="GitHub Streak" />
-</div>
----
- 
 <div align="center">
 💬 Open to Senior Frontend roles — reach out via [LinkedIn](https://linkedin.com/in/vitalii-shtark)
  
