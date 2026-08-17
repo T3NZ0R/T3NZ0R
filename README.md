@@ -1,7 +1,7 @@
 <div align="center">
 # Hi, I'm Vitalii 👋
  
-### Frontend Developer building interfaces where getting it wrong isn't an option
+### Senior Frontend Developer building interfaces where getting it wrong isn't an option
  
 Money moving. Orders executing. Accounts balancing. I work mostly in **fintech and B2B SaaS** — trading platforms, crypto marketplaces, and financial systems where the interface has to be right, not just pretty.
  
@@ -90,9 +90,9 @@ Ukrainian — native · English — B2
 ## 📊 GitHub Stats
  
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=t3nz0r&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=t3nz0r&layout=compact&hide_border=true&theme=default" alt="Top Languages" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=t3nz0r&hide_border=true&theme=default" alt="GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=T3NZ0R&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T3NZ0R&layout=compact&hide_border=true&theme=default" alt="Top Languages" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=T3NZ0R&hide_border=true&theme=default" alt="GitHub Streak" />
 </div>
 ---
  
