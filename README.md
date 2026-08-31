@@ -62,6 +62,7 @@ Money moving. Orders executing. Accounts balancing. I work mostly in **fintech a
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
  
 </div>
+
 ## 💼 Experience
  
 **Senior Frontend Developer — INOX** · Nov 2025 – present
