@@ -91,6 +91,7 @@ Ukrainian — native · English — B2
 ---
  
 <div align="center">
+ 
 💬 Open to Senior Frontend roles — reach out via [LinkedIn](https://linkedin.com/in/vitalii-shtark)
  
 <sub>Strict typing, reusable design systems, tests that catch regressions before users do.</sub>
