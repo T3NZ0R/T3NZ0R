@@ -9,7 +9,6 @@ Money moving. Orders executing. Accounts balancing. I work mostly in **fintech a
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/vitalii-shtark)
  
 </div>
----
  
 ## 🔧 What I build
  
