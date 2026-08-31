@@ -81,6 +81,7 @@ Taught React through a structured internal course program, mentoring developers 
 ## 🎓 Education
  
 **Bachelor of Science, Printing and Publishing** — National University "Lviv Polytechnic" (2020 – 2024)
+
 **JavaScript Developer Course** — Okten School (2021 – 2022)
  
 ## 🌐 Languages
