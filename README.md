@@ -20,6 +20,7 @@ Money moving. Orders executing. Accounts balancing. I work mostly in **fintech a
 ## 🛠️ Stack
  
 <div align="center">
+ 
 **Core**
  
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
